@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Md. Danish Raza | Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Md. Danish Raza - Computer Science student, AI/ML enthusiast, and developer. Explore my projects, skills, education, and achievements.">
+  <meta name="keywords" content="Md. Danish Raza, developer portfolio, computer science, AI/ML, web development">
+  <meta name="author" content="Md. Danish Raza">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ═══════════════════ HEADER / HERO ═══════════════════ -->
+  <header id="header" class="header">
+    <canvas id="particle-canvas"></canvas>
+    <div class="header-content">
+      <div class="header-logo">
+        <h1 class="header-title">
+          <span class="title-bracket">[</span>
+          <span class="title-text">DANISH RAZA</span>
+          <span class="title-bracket">]</span>
+        </h1>
+        <div class="subtitle-line"></div>
+        <p class="header-subtitle">Computer Science &amp; Engineering | AI/ML Enthusiast | Developer</p>
+      </div>
+      <div class="header-info">
+        <p class="header-brand">"Building. Learning. Solving."</p>
+      </div>
+      <div class="header-actions">
+        <a href="#about" class="btn-primary">
+          <span>EXPLORE</span>
+        </a>
+        <a href="final_cv.pdf" download="Md_Danish_Raza_CV.pdf" class="btn-secondary" title="Download CV/Resume">
+          <span>📄 CV</span>
+        </a>
+        <a href="#contact" class="btn-secondary">
+          <span>CONTACT ME</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="#header" class="navbar-logo">[ DR ]</a>
+      <ul class="navbar-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#terminal">Terminal</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ MAIN CONTENT ═══════════════════ -->
+  <main class="main-content">
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section about-section">
+      <div class="section-header">
+        <h2 class="section-title">ABOUT ME</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="section-content about-content">
+        <div class="about-header">
+          <div class="about-avatar">
+            <div class="avatar-ring"></div>
+            <img src="danish.jpeg" alt="Md. Danish Raza" class="avatar-image">
+          </div>
+          <div class="about-header-info">
+            <h2>Md. Danish Raza</h2>
+            <p class="about-role">Computer Science &amp; Engineering Student</p>
+            <p class="about-university">Lovely Professional University</p>
+            <div class="about-cgpa">
+              <span class="cgpa-label">CGPA</span>
+              <span class="cgpa-value">8.22</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-divider"></div>
+        <div class="about-text">
+          <p>I'm a 2nd-year Computer Science &amp; Engineering student passionate about building practical technology solutions. My interests span across <strong>programming</strong>, <strong>web development</strong>, and <strong>problem-solving</strong>, with a keen enthusiasm for <strong>AI/ML</strong> and emerging technologies.</p>
+          <p>I enjoy developing real-world projects that combine hardware and software, learning new technologies, and continuously improving my skills. I believe in building things that work — practical, functional, and meaningful.</p>
+          <div class="about-brand">"Building. Learning. Solving."</div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <div class="stat-icon">💻</div>
+            <div class="stat-label">Programming</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🌐</div>
+            <div class="stat-label">Web Dev</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🤖</div>
+            <div class="stat-label">AI/ML</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon">🧩</div>
+            <div class="stat-label">Problem Solving</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section projects-section">
+      <div class="section-header">
+        <h2 class="section-title">PROJECTS</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="section-content">
+        <div class="projects-grid">
+          <!-- Project 01 -->
+          <div class="project-card">
+            <div class="project-number">01</div>
+            <div class="project-visual project-visual-iot">
+              <div class="project-icon-grid">
+                <span class="p-icon">🌡️</span>
+                <span class="p-icon">📡</span>
+                <span class="p-icon">💊</span>
+                <span class="p-icon">🔔</span>
+              </div>
+            </div>
+            <h3 class="project-title">Smart Medicine Storage System</h3>
+            <div class="project-tags">
+              <span class="tag">Arduino UNO</span>
+              <span class="tag">C</span>
+              <span class="tag">IoT</span>
+              <span class="tag">DHT11</span>
+              <span class="tag">RTC</span>
+              <span class="tag">NodeMCU ESP8266</span>
+            </div>
+            <p class="project-desc">Developed a smart medicine storage system using Arduino UNO to monitor temperature and humidity via a DHT11 sensor. Integrated an RTC module for medicine schedule reminders and a reed switch with buzzer and LED for unauthorized box-opening alerts. Connected with NodeMCU ESP8266 for IoT dashboard data transmission and relay-controlled cooling.</p>
+          </div>
+          <!-- Project 02 -->
+          <div class="project-card">
+            <div class="project-number">02</div>
+            <div class="project-visual project-visual-market">
+              <div class="project-icon-grid">
+                <span class="p-icon">🛒</span>
+                <span class="p-icon">📚</span>
+                <span class="p-icon">🔄</span>
+                <span class="p-icon">🎓</span>
+              </div>
+            </div>
+            <h3 class="project-title">College Marketplace</h3>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <p class="project-desc">A student marketplace website where college students can list, browse, exchange, or sell used products. Features responsive web pages with interactive product listings and basic search functionality for a seamless campus trading experience.</p>
+          </div>
+          <!-- Project 03 -->
+          <div class="project-card">
+            <div class="project-number">03</div>
+            <div class="project-visual project-visual-result">
+              <div class="project-icon-grid">
+                <span class="p-icon">📊</span>
+                <span class="p-icon">🎯</span>
+                <span class="p-icon">📝</span>
+                <span class="p-icon">🏅</span>
+              </div>
+            </div>
+            <h3 class="project-title">Student Result Management System</h3>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+            <p class="project-desc">A student result management application for storing and displaying academic information. Uses Python for application logic and HTML/CSS for the interface. Features include entering marks, calculating results, and displaying percentage and grade information.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section skills-section">
+      <div class="section-header">
+        <h2 class="section-title">SKILLS</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="section-content">
+        <div class="skills-body">
+          <div class="skills-section">
+            <h3 class="skills-category-title"><span class="cat-icon">⌨️</span> Programming</h3>
+            <div class="skills-tags">
+              <div class="skill-chip">C</div>
+              <div class="skill-chip">C++</div>
+              <div class="skill-chip">Python</div>
+              <div class="skill-chip">JavaScript</div>
+            </div>
+          </div>
+          <div class="skills-section">
+            <h3 class="skills-category-title"><span class="cat-icon">🌐</span> Web Development</h3>
+            <div class="skills-tags">
+              <div class="skill-chip">HTML</div>
+              <div class="skill-chip">CSS</div>
+              <div class="skill-chip">JavaScript</div>
+            </div>
+          </div>
+          <div class="skills-section">
+            <h3 class="skills-category-title"><span class="cat-icon">🛠️</span> Tools</h3>
+            <div class="skills-tags">
+              <div class="skill-chip">GitHub</div>
+              <div class="skill-chip">Visual Studio Code</div>
+            </div>
+          </div>
+          <div class="skills-section">
+            <h3 class="skills-category-title"><span class="cat-icon">🤝</span> Soft Skills</h3>
+            <div class="skills-tags">
+              <div class="skill-chip soft">Problem-Solving</div>
+              <div class="skill-chip soft">Team Player</div>
+              <div class="skill-chip soft">Communication</div>
+              <div class="skill-chip soft">Adaptability</div>
+              <div class="skill-chip soft">Time Management</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section education-section">
+      <div class="section-header">
+        <h2 class="section-title">EDUCATION</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="section-content">
+        <div class="timeline">
+          <div class="timeline-item current">
+            <div class="timeline-dot"></div>
+            <div class="timeline-connector"></div>
+            <div class="timeline-card">
+              <span class="timeline-badge">Current</span>
+              <h3>Lovely Professional University</h3>
+              <p class="timeline-degree">Bachelor of Technology — Computer Science &amp; Engineering</p>
+              <p class="timeline-detail">Currently in 2nd Year</p>
+              <div class="timeline-metric">
+                <span class="metric-label">CGPA</span>
+                <span class="metric-value">8.22</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-connector"></div>
+            <div class="timeline-card">
+              <h3>Aligarh Muslim University</h3>
+              <p class="timeline-degree">Intermediate (12th)</p>
+              <div class="timeline-metric">
+                <span class="metric-label">Score</span>
+                <span class="metric-value">81.2%</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <h3>Gurukul Public School, Sherghati, Bihar</h3>
+              <p class="timeline-degree">Matriculation (10th)</p>
+              <div class="timeline-metric">
+                <span class="metric-label">Score</span>
+                <span class="metric-value">63%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES SECTION -->
+    <section id="certificates" class="section certificates-section">
+      <div class="section-header">
+        <h2 class="section-title">CERTIFICATES &amp; TRAINING</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="section-content">
+        <div class="cert-grid">
+          <div class="cert-card">
+            <div class="cert-seal">🏅</div>
+            <div class="cert-info">
+              <h3>C Programming</h3>
+              <p class="cert-issuer">freeCodeCamp</p>
+              <span class="cert-year">2026</span>
+            </div>
+            <div class="cert-pattern"></div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-seal">🏅</div>
+            <div class="cert-info">
+              <h3>C++ Programming</h3>
+              <p class="cert-issuer">Cisco Networking Academy</p>
+              <span class="cert-year">2026</span>
+            </div>
+            <div class="cert-pattern"></div>
+          </div>
+        </div>
+        <!-- Training -->
+        <div class="training-section">
+          <h3 class="training-title">TRAINING_MODULE</h3>
+          <div class="training-card">
+            <div class="training-header">
+              <span class="training-org">freeCodeCamp</span>
+              <span class="training-year">2026</span>
+            </div>
+            <h4>Responsive Web Design &amp; Programming Fundamentals</h4>
+            <div class="training-topics">
+              <span class="topic-chip">HTML &amp; CSS Fundamentals</span>
+              <span class="topic-chip">Responsive Web Pages</span>
+              <span class="topic-chip">JavaScript Basics</span>
+              <span class="topic-chip">Variables &amp; Functions</span>
+              <span class="topic-chip">Conditions &amp; Loops</span>
+              <span class="topic-chip">Arrays</span>
+              <span class="topic-chip">DOM Manipulation</span>
+              <span class="topic-chip">Problem-Solving</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TERMINAL SECTION -->
+    <section id="terminal" class="section terminal-section">
+      <div class="section-header">
+        <h2 class="section-title">COMMAND TERMINAL</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="section-content">
+        <div class="terminal-container">
+          <div class="terminal-header">
+            <span class="terminal-title">danish@portfolio:~$</span>
+            <div class="terminal-info">Type 'help' for commands</div>
+          </div>
+          <div class="terminal-output" id="terminal-output">
+            <div class="terminal-line">
+              <span class="terminal-prompt">danish@portfolio:~$</span>
+              <span class="terminal-text">Welcome! Type 'help' to see available commands.</span>
+            </div>
+          </div>
+          <div class="terminal-input-wrapper">
+            <span class="terminal-prompt">danish@portfolio:~$</span>
+            <input 
+              type="text" 
+              id="terminal-input" 
+              class="terminal-input" 
+              placeholder="Enter command or search..."
+              autocomplete="off"
+              spellcheck="false"
+            >
+          </div>
+        </div>
+        <div class="terminal-commands">
+          <h3 class="commands-title">Quick Commands</h3>
+          <div class="commands-grid">
+            <button class="cmd-btn" data-cmd="help">help</button>
+            <button class="cmd-btn" data-cmd="about">about</button>
+            <button class="cmd-btn" data-cmd="projects">projects</button>
+            <button class="cmd-btn" data-cmd="skills">skills</button>
+            <button class="cmd-btn" data-cmd="education">education</button>
+            <button class="cmd-btn" data-cmd="contact">contact</button>
+            <button class="cmd-btn" data-cmd="search">search [query]</button>
+            <button class="cmd-btn" data-cmd="clear">clear</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="section-header">
+        <h2 class="section-title">CONTACT</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="section-content">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon">✉️</div>
+            <h4>Email</h4>
+            <p>associate.danish@gmail.com</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📱</div>
+            <h4>Mobile</h4>
+            <p>+91 7091242479</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">💼</div>
+            <h4>LinkedIn</h4>
+            <p>dan-ish-raza</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">🐙</div>
+            <h4>GitHub</h4>
+            <p>shidan-byte</p>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:associate.danish@gmail.com" class="btn-primary contact-btn">
+            <span>SEND EMAIL</span>
+          </a>
+          <a href="https://www.linkedin.com/in/dan-ish-raza" target="_blank" rel="noopener noreferrer" class="btn-secondary contact-btn">
+            <span>OPEN LINKEDIN</span>
+          </a>
+          <a href="https://github.com/shidan-byte" target="_blank" rel="noopener noreferrer" class="btn-secondary contact-btn">
+            <span>OPEN GITHUB</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2026 Md. Danish Raza. All rights reserved.</p>
+      <p class="footer-brand">"Building. Learning. Solving."</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
